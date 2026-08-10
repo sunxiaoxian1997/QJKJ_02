@@ -1,24 +1,24 @@
 # QJKJ_02
 
-Unity 2022.3 LTS project for the QJKJ_02 experience.
+QJKJ_02 Unity 项目，基于 Unity 2022.3 LTS 开发。
 
-## Requirements
+## 环境要求
 
 - Unity `2022.3.62f3`
-- Windows development environment
+- Windows 开发环境
 
-## Project layout
+## 项目结构
 
-- `Assets/Scenes` contains the project scenes.
-- `Assets/Animations` and `Assets/Materials` contain visual content.
-- `Packages` and `ProjectSettings` define dependencies and project configuration.
+- `Assets/Scenes`：项目场景。
+- `Assets/Animations`、`Assets/Materials`：动画与视觉内容。
+- `Packages`、`ProjectSettings`：依赖和项目配置。
 
-## Open the project
+## 打开项目
 
-1. Add this folder to Unity Hub with Unity `2022.3.62f3`.
-2. Open the project and allow Package Manager to restore dependencies.
-3. Check the Console before editing scenes or producing a build.
+1. 在 Unity Hub 中使用 `2022.3.62f3` 添加此目录。
+2. 打开项目并等待 Package Manager 还原依赖。
+3. 编辑场景或构建前检查 Console。
 
-## Version-control policy
+## 版本控制
 
-Source assets, `.meta` files, `Packages`, and `ProjectSettings` are versioned. Unity-generated folders, IDE files, and build outputs are ignored.
+源资源、`.meta`、`Packages` 和 `ProjectSettings` 会被提交；Unity 生成目录、IDE 文件和构建产物已忽略。
